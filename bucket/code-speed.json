@@ -1,16 +1,16 @@
 {
-    "version": "0.2.0",
+    "version": "0.2.2",
     "description": "Live token speed, usage, cost and quotas of coding agents, in the system tray.",
     "homepage": "https://github.com/daemonx666/code-speed",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/daemonx666/code-speed/releases/download/v0.2.0/code-speed-v0.2.0-windows-amd64-portable.zip",
-            "hash": "3c7473317349431a0ad76b3cadcbfe9972a915030f06fa54031394689e3cc9ff"
+            "url": "https://github.com/daemonx666/code-speed/releases/download/v0.2.2/code-speed-v0.2.2-windows-amd64-portable.zip",
+            "hash": "f25cdde587f9929d93921bf0850d9d7dbb8257a3952a77d100bb1faeb8738aa4"
         },
         "arm64": {
-            "url": "https://github.com/daemonx666/code-speed/releases/download/v0.2.0/code-speed-v0.2.0-windows-arm64-portable.zip",
-            "hash": "e7609137ae6104e2fef60cd4263f6c76e53ee3e515c37a7aa05ca468a3a8b34e"
+            "url": "https://github.com/daemonx666/code-speed/releases/download/v0.2.2/code-speed-v0.2.2-windows-arm64-portable.zip",
+            "hash": "aa24e4a91c00ef7aae58efb4a22ce1b162123f8e36de81bde92c8817df713384"
         }
     },
     "shortcuts": [
